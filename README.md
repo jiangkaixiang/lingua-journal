@@ -44,3 +44,7 @@
 - **使用环节**：阅读器 UI 骨架、SRS 算法注释、README 初稿撰写。
 - **人机协作方式**：由参赛者独立完成核心设计（划词交互逻辑、SRS 策略、AI 适配器模式、难度标注模型）。AI 工具仅用于生成初版代码，参赛者对代码进行了人工审查、逻辑校对与边界条件修正（如划词正则过滤、滚动百分比安全限制、API Key 缺失时的降级处理）。
 - **声明**：代码不包含任何未授权第三方源码；Mock 词库为自建；LLM 调用为用户自带 Key 的可选增强，默认离线可完整演示。
+
+- 以下是项目演示视频链接
+- 通过网盘分享的文件：lingua-journal_README.md at main · jiangkaixiang_lingua-journal 和另外 1 个页面 - 个人 - Microsoft​ Edge 2026-12-05 16-14-37.mp4
+链接: https://pan.baidu.com/s/1XZ5zhTpyy2qIFYo9-a8f6w?pwd=1111 提取码: 1111
